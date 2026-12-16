@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zoho-creator": {
+      "type": "http",
+      "url": "https://creator-to-claude-60092605497.zohomcp.in/mcp/ce795b09a457ae2231242b9500719167/message"
+    }
+  }
+}
